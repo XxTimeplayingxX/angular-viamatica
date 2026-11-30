@@ -28,3 +28,6 @@ Proyecto propuesto: StockApp, inventario ficticio con Angular, Tailwind y API .N
 Concepto → problema → ejemplo mínimo → ejemplo de negocio → ejercicio → prueba → retroalimentación.
 
 Estado: documentación inicial; los ejemplos requieren ejecución local y validación antes de impartirlos.
+
+## Clase 06 — Templates y Data Binding
+- [Guía interactiva HTML (4 horas)](labs/06-templates-data-binding/index.html): seis lecciones, 18 ejercicios con soluciones, demostraciones y reto final. Descargar o clonar y abrir en el navegador. Las demos usan JavaScript nativo; los fragmentos Angular requieren un proyecto Angular 22. No se han ejecutado pruebas de compilación.
