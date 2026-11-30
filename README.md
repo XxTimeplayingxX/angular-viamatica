@@ -31,3 +31,6 @@ Estado: documentación inicial; los ejemplos requieren ejecución local y valida
 
 ## Clase 06 — Templates y Data Binding
 - [Guía interactiva HTML (4 horas)](labs/06-templates-data-binding/index.html): seis lecciones, 18 ejercicios con soluciones, demostraciones y reto final. Descargar o clonar y abrir en el navegador. Las demos usan JavaScript nativo; los fragmentos Angular requieren un proyecto Angular 22. No se han ejecutado pruebas de compilación.
+
+### Taller de código interactivo
+- [Abrir taller](labs/06-templates-data-binding/taller.html): 24 ejercicios, seis guiados y 18 retos, archivos HTML/CSS/TS copiables y descargables, editor TS con borradores locales, soluciones ocultas, tips y demostraciones simuladas. Ejecutar los archivos en un proyecto Angular 22 para comprobar el código. No se ha realizado compilación ni prueba de navegador.
